@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pallavi Guda - Front-End Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Exo+2:wght@300;400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0c0c1e 0%, #1a1a2e 50%, #16213e 100%);
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    .gradient-text {
+      background: linear-gradient(45deg, #00d4ff, #8b5cf6, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .neon-btn {
+      background: linear-gradient(90deg, #00d4ff, #8b5cf6);
+      box-shadow: 0 0 15px #00d4ff, 0 0 25px #8b5cf6;
+      transition: all 0.3s ease;
+    }
+    .neon-btn:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 0 25px #ec4899, 0 0 40px #8b5cf6;
+    }
+
+    .stars { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; }
+    .star { position: absolute; background: white; border-radius: 50%; animation: twinkle 3s infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+
+    html { scroll-behavior: smooth; }
+    .section { min-height: 100vh; padding: 80px 0; }
+  </style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-black bg-opacity-40 backdrop-blur-md border-b border-white border-opacity-10 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="gradient-text text-2xl font-bold">PALLAVI.DEV</h1>
+      <div class="hidden md:flex gap-6">
+        <a href="#home" class="hover:text-cyan-400">Home</a>
+        <a href="#about" class="hover:text-cyan-400">About</a>
+        <a href="#skills" class="hover:text-cyan-400">Skills</a>
+        <a href="#projects" class="hover:text-cyan-400">Projects</a>
+        <a href="#education" class="hover:text-cyan-400">Education</a>
+        <a href="#certifications" class="hover:text-cyan-400">Certifications</a>
+        <a href="#hobbies" class="hover:text-cyan-400">Hobbies</a>
+        <a href="#contact" class="hover:text-cyan-400">Contact</a>
+      </div>
+      <a href="assets/resume.pdf" download="Pallavi_Guda_Resume.pdf" class="hidden md:inline-block px-4 py-2 rounded-lg neon-btn text-black font-semibold">
+        Download Resume
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="section flex items-center justify-center text-center">
+    <div>
+      <h1 class="gradient-text text-5xl md:text-7xl font-extrabold mb-6">Pallavi Guda</h1>
+      <h2 class="text-xl md:text-3xl text-cyan-300 mb-6">Front-End Developer</h2>
+      <p class="text-gray-300 max-w-xl mx-auto mb-8">
+        Enthusiastic and detail-oriented Front-End Developer with strong skills in React.js, JavaScript, and modern web technologies. Passionate about creating responsive, user-friendly applications.
+      </p>
+      <div class="flex gap-4 justify-center">
+        <a href="#projects" class="px-6 py-3 rounded-lg border-2 border-cyan-400 hover:bg-cyan-500 transition">View Projects</a>
+        <a href="#contact" class="px-6 py-3 rounded-lg neon-btn text-black font-semibold">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section container mx-auto px-6">
+    <h2 class="gradient-text text-4xl font-bold text-center mb-12">About Me</h2>
+    <p class="text-center text-gray-300 max-w-3xl mx-auto">
+      Enthusiastic and detail-oriented Front-End Developer with a strong foundation in HTML, CSS, JavaScript, and React.js. Passionate about building responsive, user-friendly web interfaces and enhancing user experiences. Skilled in translating UI/UX designs into interactive applications and familiar with version control tools like Git. Eager to contribute to a collaborative development team and grow in a fast-paced environment. Committed to continuous learning and staying updated with the latest web technologies and trends.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section container mx-auto px-6">
+    <h2 class="gradient-text text-4xl font-bold text-center mb-12">Skills</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-cyan-400 font-bold mb-4">Frontend</h3>
+        <p>HTML5, CSS3, JavaScript (ES6+), React.js, Bootstrap, Tailwind CSS</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-purple-400 font-bold mb-4">Backend</h3>
+        <p>Node.js, Python, Java</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-pink-400 font-bold mb-4">Tools</h3>
+        <p>Git, GitHub, VS Code, Chrome DevTools, npm</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-yellow-400 font-bold mb-4">Other</h3>
+        <p>Responsive Design, Flexbox, CSS Grid, REST APIs, JSON</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section container mx-auto px-6">
+    <h2 class="gradient-text text-4xl font-bold text-center mb-12">Projects</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-cyan-400 font-bold mb-3">Interactive JS Dashboard</h3>
+        <p class="text-gray-300 text-sm">Created an admin dashboard with Chart.js, real-time updates via WebSockets, and filtering/sorting.</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-purple-400 font-bold mb-3">Real-time Chat App</h3>
+        <p class="text-gray-300 text-sm">Built using Socket.IO, Node.js & Express with user authentication and multiple chat rooms.</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-pink-400 font-bold mb-3">Puzzle Solver Game</h3>
+        <p class="text-gray-300 text-sm">Developed a puzzle game in JavaScript with difficulty levels, animations, and audio feedback.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section container mx-auto px-6">
+    <h2 class="gradient-text text-4xl font-bold text-center mb-12">Education</h2>
+    <div class="space-y-6 max-w-3xl mx-auto">
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl border-l-4 border-cyan-400">
+        <h3 class="font-bold text-lg">Bachelor of Science in Computer Science</h3>
+        <p class="text-cyan-300">Govt. Degree College for Women, Nalgonda (2019 - 2024)</p>
+        <p class="text-gray-300">Score: 7.17 CGPA</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl border-l-4 border-purple-400">
+        <h3 class="font-bold text-lg">Intermediate</h3>
+        <p class="text-purple-300">Gouthami Junior College for Girls, Nalgonda (2017 - 2019)</p>
+        <p class="text-gray-300">Score: 778</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl border-l-4 border-pink-400">
+        <h3 class="font-bold text-lg">High School</h3>
+        <p class="text-pink-300">Sri Sravanthi Vidya Nikethan High School, Nalgonda (2016 - 2017)</p>
+        <p class="text-gray-300">Score: 8.0 CGPA</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="section container mx-auto px-6">
+    <h2 class="gradient-text text-4xl font-bold text-center mb-12">Certifications</h2>
+    <div class="max-w-3xl mx-auto space-y-6">
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl border-l-4 border-yellow-400">
+        <h3 class="font-bold text-lg">JavaScript – The Complete Guide (Beginner + Advanced)</h3>
+        <p class="text-yellow-300">Udemy | Issued: July 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hobbies & Languages -->
+  <section id="hobbies" class="section container mx-auto px-6">
+    <h2 class="gradient-text text-4xl font-bold text-center mb-12">Hobbies & Languages</h2>
+    <div class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-cyan-400 font-bold mb-3">Hobbies</h3>
+        <p class="text-gray-300">Fashion Designing, Photography, Travelling</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-10 rounded-xl">
+        <h3 class="text-purple-400 font-bold mb-3">Languages</h3>
+        <p class="text-gray-300">English, Hindi, Telugu</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section container mx-auto px-6">
+    <h2 class="gradient-text text-4xl font-bold text-center mb-12">Contact</h2>
+    <div class="max-w-3xl mx-auto text-center text-gray-300">
+      <p>Email: <a href="mailto:gudapallavi20@gmail.com" class="text-cyan-400">gudapallavi20@gmail.com</a></p>
+      <p>Location: Rangareddy, Telangana</p>
+      <div class="mt-6 flex justify-center gap-6">
+        <a href="https://github.com/GudaPallavi02" target="_blank" class="hover:text-cyan-400">GitHub</a>
+        <a href="http://linkedin.pallavi-srinivas-780924295" target="_blank" class="hover:text-cyan-400">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black bg-opacity-60 py-6 text-center">
+    <p class="text-gray-400">© 2025 Pallavi Guda. All Rights Reserved.</p>
+    <a href="assets/resume.pdf" download="Pallavi_Guda_Resume.pdf" class="mt-3 inline-block px-4 py-2 rounded-lg neon-btn text-black font-semibold">
+      Download Resume
+    </a>
+  </footer>
+
+  <script>
+    function createStars() {
+      const starsContainer = document.getElementById('stars');
+      for (let i = 0; i < 100; i++) {
+        const star = document.createElement('div');
+        star.className = 'star';
+        star.style.left = Math.random() * 100 + '%';
+        star.style.top = Math.random() * 100 + '%';
+        star.style.width = Math.random() * 3 + 'px';
+        star.style.height = star.style.width;
+        star.style.animationDelay = Math.random() * 3 + 's';
+        starsContainer.appendChild(star);
+      }
+    }
+    document.addEventListener('DOMContentLoaded', createStars);
+  </script>
+</body>
+</html>
